@@ -1,0 +1,7 @@
+region,genes_in_region,genes_tested,GO_terms,note
+Up in both,118,118,123,
+Up in microglia only,628,587,1,
+Up in astrocytes only,377,355,123,
+Down in both,50,50,0,
+Down in microglia only,895,850,54,
+Down in astrocytes only,176,168,1,

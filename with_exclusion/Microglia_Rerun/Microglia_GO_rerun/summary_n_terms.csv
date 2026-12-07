@@ -1,0 +1,10 @@
+analysis,n_terms
+ORA_up_BP,97
+ORA_down_BP,57
+ORA_up_MF,9
+ORA_down_MF,4
+ORA_up_CC,2
+ORA_down_CC,12
+GSEA_BP,301
+GSEA_MF,75
+GSEA_CC,86
